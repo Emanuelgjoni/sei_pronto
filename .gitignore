@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build/source artifacts (the website only needs the dist files)
+TAXI*.pdf
+logo-page-1.png
+sei-pronto-taxi.zip
+
+# OS
+desktop.ini
+.DS_Store
+Thumbs.db
+
+# Local
+.env
+.env.local
+.vercel

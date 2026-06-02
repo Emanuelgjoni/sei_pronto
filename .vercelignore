@@ -1,0 +1,9 @@
+node_modules
+package.json
+package-lock.json
+*.mjs
+*.pdf
+logo-page-1.png
+sei-pronto-taxi.zip
+README.md
+desktop.ini

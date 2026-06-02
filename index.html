@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sei Pronto Taxi</title>
+<meta name="description" id="metaDesc" content="Sei Pronto Taxi — fast and safe taxi, 24/7.">
+<meta name="theme-color" content="#0f1115">
+<meta property="og:title" content="Sei Pronto Taxi">
+<meta property="og:description" content="Fast and safe taxi — available 24/7. Call, WhatsApp or find us.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/logo.png">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top bar: language switcher -->
+  <header class="topbar">
+    <img class="topbar__mark" src="assets/mark.png" alt="Sei Pronto Taxi">
+    <nav class="lang" aria-label="Language">
+      <button class="lang__btn" data-lang="sq" type="button">SQ</button>
+      <button class="lang__btn" data-lang="it" type="button">IT</button>
+      <button class="lang__btn" data-lang="en" type="button">EN</button>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="hero__inner">
+      <img class="hero__logo" src="assets/logo.png" alt="Sei Pronto Taxi">
+      <span class="badge" id="badge247" hidden>● <span data-i18n="badge247">Available 24/7</span></span>
+      <h1 class="hero__tagline" data-i18n="tagline">Your ride, always ready</h1>
+      <p class="hero__subtitle" data-i18n="subtitle">Fast and safe taxi — around the clock</p>
+      <a class="cta cta--call" id="ctaCall" href="#">
+        <span><strong data-i18n="callBtn">Call now</strong><small id="ctaCallNum">+355 68 912 2222</small></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Contact buttons -->
+  <main class="wrap">
+    <h2 class="section-title" data-i18n="contactTitle">Contact us with one tap</h2>
+    <div class="grid" id="contactGrid">
+
+      <a class="tile tile--call" id="btnCall" href="#">
+        <span class="tile__txt"><strong data-i18n="callBtn">Call now</strong><small data-i18n="callSub">Instant answer</small></span>
+      </a>
+
+      <a class="tile tile--wa" id="btnWa" href="#" target="_blank" rel="noopener">
+        <span class="tile__txt"><strong data-i18n="whatsappBtn">WhatsApp</strong><small data-i18n="whatsappSub">Book with a message</small></span>
+      </a>
+
+      <a class="tile tile--ig" id="btnIg" href="#" target="_blank" rel="noopener">
+        <span class="tile__txt"><strong data-i18n="instagramBtn">Instagram</strong><small>@seiprontotaxi</small></span>
+      </a>
+
+      <a class="tile tile--fb" id="btnFb" href="#" target="_blank" rel="noopener">
+        <span class="tile__txt"><strong data-i18n="facebookBtn">Facebook</strong><small>Sei Pronto Taxi</small></span>
+      </a>
+
+      <a class="tile tile--loc" id="btnLoc" href="#" target="_blank" rel="noopener">
+        <span class="tile__txt"><strong data-i18n="locationBtn">Find us</strong><small data-i18n="locationSub">Open in maps</small></span>
+      </a>
+
+      <a class="tile tile--mail" id="btnMail" href="#" hidden>
+        <span class="tile__txt"><strong data-i18n="emailBtn">Email</strong><small id="mailAddr"></small></span>
+      </a>
+
+    </div>
+
+    <button class="savecard" id="btnVcard" type="button">
+      <span data-i18n="saveContact">Save contact</span>
+    </button>
+  </main>
+
+  <footer class="footer">
+    <img class="footer__mark" src="assets/mark.png" alt="Sei Pronto Taxi">
+    <p><strong id="footBrand">Sei Pronto Taxi</strong> · <span id="footYear"></span> · <span data-i18n="footerRights">All rights reserved.</span></p>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
