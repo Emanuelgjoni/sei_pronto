@@ -44,13 +44,6 @@
 
     $("btnLoc").href = C.mapsUrl || "#";
 
-    if (C.email) {
-      var m = $("btnMail");
-      m.href = "mailto:" + C.email;
-      $("mailAddr").textContent = C.email;
-      m.hidden = false;
-    }
-
     if (C.available247) $("badge247").hidden = false;
 
     $("footBrand").textContent = C.brandName || "Sei Pronto Taxi";
@@ -101,7 +94,6 @@
         "TEL;TYPE=CELL:" + tel,
         "TEL;TYPE=WhatsApp:+" + digits(C.whatsappIntl)
       ];
-      if (C.email) lines.push("EMAIL:" + C.email);
       if (C.instagramUrl) lines.push("URL:" + C.instagramUrl);
       if (C.facebookUrl) lines.push("URL:" + C.facebookUrl);
       lines.push("NOTE:Taxi 24/7", "END:VCARD");

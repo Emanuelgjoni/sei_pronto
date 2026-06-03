@@ -37,9 +37,6 @@ window.CONFIG = {
      This button opens directions for the customer.                 */
   mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sei+Pronto+Taxi+Albania",
 
-  /* ---- Email (optional). Leave "" to hide the email button. ---- */
-  email: "",
-
   /* ---- 24/7 badge: true shows "Available 24/7", false hides it -- */
   available247: true,
 

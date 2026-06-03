@@ -145,9 +145,6 @@ a{color:inherit;text-decoration:none}
 .tile--loc::before{background:linear-gradient(180deg,var(--green),var(--green-d))}
 .tile--loc:hover{border-color:var(--green)}
 
-.tile--mail::before{background:#8b93a6}
-.tile--mail:hover{border-color:#8b93a6}
-
 /* ---- Save contact ---- */
 .savecard{
   display:flex;align-items:center;justify-content:center;
